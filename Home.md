@@ -17,6 +17,6 @@ The sequence can be started using the button.
 Links: [YouTube Video](https://www.youtube.com/watch?v=WUYGKxv7_tQ)
 
 Screenshots of code: 
-https://github.com/aniljp97/CS5590/blob/master/ICP-1/Documentation/Screenshots/IOT%20Lesson%201%20Screenshot.png
+![](https://github.com/aniljp97/CS5590/blob/master/ICP-1/Documentation/Screenshots/IOT%20Lesson%201%20Screenshot.png)
 
-Contributors: SaeedAlmohisen Daudimania
+Contributors: [Daudi Williams](https://github.com/Daudimania) [Saeed Al-Qarni](https://github.com/SaeedAlmohisen)
