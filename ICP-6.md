@@ -7,6 +7,7 @@ Here we have the input connections for Celsius to Fahrenheit:
 ![](https://github.com/aniljp97/CS5590/blob/master/ICP-6/Documentation/Screenshot%20from%202020-03-05%2021-17-47.png)
 
 Here we have the output for both:
+
 ![](https://github.com/aniljp97/CS5590/blob/master/ICP-6/Documentation/Screenshot%20from%202020-03-05%2021-17-14.png)
 
 [YouTube Video](https://youtu.be/GRv5fs40wjw)
