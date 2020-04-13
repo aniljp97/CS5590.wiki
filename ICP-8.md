@@ -20,5 +20,5 @@ In this ICP, we created a web form using Flask to upload an image and applied de
 
 
 ### Contributors: 
-1. [Saeed] (https://github.com/SaeedAlmohisen)
-2. [Daudi] (https://github.com/Daudimania)
+1. [Saeed](https://github.com/SaeedAlmohisen)
+2. [Daudi](https://github.com/Daudimania)
