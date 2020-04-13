@@ -37,4 +37,4 @@ In this ICP, we do the Audio detection based on some classifications from UrbanS
 
 ### Contributors: 
 1. [Saeed](https://github.com/SaeedAlmohisen)
-2. [Daudi] (https://github.com/Daudimania)
+2. [Daudi](https://github.com/Daudimania)
