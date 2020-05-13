@@ -1,22 +1,14 @@
 In this ICP we used a raspberry pi to not only control LEDs, but to send tweets through node red. 
 
 **Raspberry Pi connected to LED's**
-![](https://github.com/Daudimania/CS5590/blob/master/ICP-7/Screenshots/thumbnail_Image.jpg)
-
-**Button to turn off the LED**
-![](https://github.com/Daudimania/CS5590/blob/master/ICP-7/Screenshots/thumbnail_Image%20(1).jpg)
+![](https://github.com/aniljp97/CS5590/blob/master/ICP-7/Documentation/Screenshots/thumbnail_IMG_20200513_002530491.jpg)
 
 **Node Red to send Tweets**
-![](https://github.com/Daudimania/CS5590/blob/master/ICP-7/Screenshots/ICP7%20Shot.png)
+![](https://github.com/aniljp97/CS5590/blob/master/ICP-7/Documentation/Screenshots/ICP7%20Shot.png)
 
-**Connection to Humidity Detector**
-![](https://github.com/Daudimania/CS5590/blob/master/ICP-7/Screenshots/20200428_185428%20(1).jpg)
+)
 
-**Tweet that was sent**
-![](https://github.com/Daudimania/CS5590/blob/master/ICP-7/Screenshots/ICP7.PNG)
-
-Youtube Video
-https://youtu.be/gswMm9xaBdc
+[Youtube Video](https://www.youtube.com/watch?v=YBEhger4rIU)
 
 Contributors:
 1. [Saeed] (https://github.com/SaeedAlmohisen)
