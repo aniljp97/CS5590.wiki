@@ -1,4 +1,7 @@
-Vision based systems are fundamental for those with disabilities or those who do not know how to use computers inherently. It makes computers accessible for more of the population. This is an image-based system using the Raspberry Pi and the Pi Camera. It will capture images to preform hand gesture distinction and facial recognition.
+Vision based systems are fundamental for those with disabilities or those who do not know how to use computers inherently. It makes computers accessible for more of the population. This is an image-based system using the Raspberry Pi and the Pi Camera. 
+![](https://github.com/aniljp97/CS5590/blob/master/Final%20Project/Documentation/ScreenShots/raspberrypi.png)
+![](https://github.com/aniljp97/CS5590/blob/master/Final%20Project/Documentation/ScreenShots/pi_camera.jpg)
+It will capture images to preform hand gesture distinction and facial recognition.
 
 ### Hand Gesture distinction
 In this increment of the project, we are distinguishing between 4 different hand gestures: left, right, palm, peace. 
@@ -15,4 +18,6 @@ The above initial after image conversion:
 ![](https://github.com/aniljp97/CS5590/blob/master/Final%20Project/Documentation/ScreenShots/palm%20(1)_resized.jpg)
 ![](https://github.com/aniljp97/CS5590/blob/master/Final%20Project/Documentation/ScreenShots/peace%20(1)_resized.jpg)
 ![](https://github.com/aniljp97/CS5590/blob/master/Final%20Project/Documentation/ScreenShots/right%20(1)_resized.jpg)
+
+
 
